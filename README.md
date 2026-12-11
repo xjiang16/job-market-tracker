@@ -135,20 +135,20 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 09, 2026): **182 postings** after deduplication.
+Current snapshot (updated December 11, 2026): **187 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|
-| SQL | 23 postings | 12.6% |
-| Python | 16 postings | 8.8% |
-| AWS | 10 postings | 5.5% |
-| Snowflake | 9 postings | 4.9% |
+| SQL | 24 postings | 12.8% |
+| Python | 18 postings | 9.6% |
+| AWS | 10 postings | 5.3% |
+| Snowflake | 9 postings | 4.8% |
+| Databricks | 7 postings | 3.7% |
 | Spark | 5 postings | 2.7% |
-| Databricks | 5 postings | 2.7% |
-| dbt | 4 postings | 2.2% |
-| Kafka | 4 postings | 2.2% |
+| dbt | 4 postings | 2.1% |
+| Kafka | 4 postings | 2.1% |
+| Java | 4 postings | 2.1% |
 | Airflow | 3 postings | 1.6% |
-| Java | 3 postings | 1.6% |
 | BigQuery | 2 postings | 1.1% |
 | GCP | 2 postings | 1.1% |
 | Scala | 2 postings | 1.1% |
@@ -156,9 +156,9 @@ Current snapshot (updated December 09, 2026): **182 postings** after deduplicati
 | Docker | 0 postings | 0.0% |
 | Terraform | 0 postings | 0.0% |
 
-The most notable finding is that **77.5% of postings (141 out of 182) mention none of the 16 tracked tools explicitly**.
+The most notable finding is that **76.5% of postings (143 out of 187) mention none of the 16 tracked tools explicitly**.
 
-Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.6%).
+Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.8%).
 
 This is a growing sample, refreshed automatically once a day via [GitHub Actions](https://github.com/xjiang16/job-market-tracker/actions/workflows/refresh-results.yml). See the [live results page](https://xjiang16.github.io/job-market-tracker/) for the current interactive chart, or the roadmap below for what's next.
 <!-- AUTO-GENERATED:RESULTS:END -->
