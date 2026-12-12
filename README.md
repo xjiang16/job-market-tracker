@@ -135,16 +135,16 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 11, 2026): **187 postings** after deduplication.
+Current snapshot (updated December 12, 2026): **188 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|
-| SQL | 24 postings | 12.8% |
-| Python | 18 postings | 9.6% |
+| SQL | 25 postings | 13.3% |
+| Python | 19 postings | 10.1% |
 | AWS | 10 postings | 5.3% |
 | Snowflake | 9 postings | 4.8% |
 | Databricks | 7 postings | 3.7% |
-| Spark | 5 postings | 2.7% |
+| Spark | 6 postings | 3.2% |
 | dbt | 4 postings | 2.1% |
 | Kafka | 4 postings | 2.1% |
 | Java | 4 postings | 2.1% |
@@ -156,9 +156,9 @@ Current snapshot (updated December 11, 2026): **187 postings** after deduplicati
 | Docker | 0 postings | 0.0% |
 | Terraform | 0 postings | 0.0% |
 
-The most notable finding is that **76.5% of postings (143 out of 187) mention none of the 16 tracked tools explicitly**.
+The most notable finding is that **76.1% of postings (143 out of 188) mention none of the 16 tracked tools explicitly**.
 
-Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.8%).
+Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (13.3%).
 
 This is a growing sample, refreshed automatically once a day via [GitHub Actions](https://github.com/xjiang16/job-market-tracker/actions/workflows/refresh-results.yml). See the [live results page](https://xjiang16.github.io/job-market-tracker/) for the current interactive chart, or the roadmap below for what's next.
 <!-- AUTO-GENERATED:RESULTS:END -->

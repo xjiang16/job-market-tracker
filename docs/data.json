@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-11",
-  "total_postings": 187,
+  "last_updated": "2026-12-12",
+  "total_postings": 188,
   "skills": [
     {
       "label": "SQL",
-      "count": 24,
-      "pct": 12.8
+      "count": 25,
+      "pct": 13.3
     },
     {
       "label": "Python",
-      "count": 18,
-      "pct": 9.6
+      "count": 19,
+      "pct": 10.1
     },
     {
       "label": "AWS",
@@ -29,8 +29,8 @@
     },
     {
       "label": "Spark",
-      "count": 5,
-      "pct": 2.7
+      "count": 6,
+      "pct": 3.2
     },
     {
       "label": "dbt",
@@ -84,5 +84,5 @@
     }
   ],
   "none_mentioned": 143,
-  "none_mentioned_pct": 76.5
+  "none_mentioned_pct": 76.1
 }
