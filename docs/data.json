@@ -1,11 +1,11 @@
 {
   "last_updated": "2026-12-12",
-  "total_postings": 188,
+  "total_postings": 189,
   "skills": [
     {
       "label": "SQL",
       "count": 25,
-      "pct": 13.3
+      "pct": 13.2
     },
     {
       "label": "Python",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 143,
-  "none_mentioned_pct": 76.1
+  "none_mentioned": 144,
+  "none_mentioned_pct": 76.2
 }
