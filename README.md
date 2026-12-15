@@ -135,14 +135,14 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 13, 2026): **189 postings** after deduplication.
+Current snapshot (updated December 15, 2026): **190 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|
 | SQL | 25 postings | 13.2% |
-| Python | 19 postings | 10.1% |
+| Python | 19 postings | 10.0% |
 | AWS | 10 postings | 5.3% |
-| Snowflake | 9 postings | 4.8% |
+| Snowflake | 9 postings | 4.7% |
 | Databricks | 7 postings | 3.7% |
 | Spark | 6 postings | 3.2% |
 | dbt | 4 postings | 2.1% |
@@ -156,7 +156,7 @@ Current snapshot (updated December 13, 2026): **189 postings** after deduplicati
 | Docker | 0 postings | 0.0% |
 | Terraform | 0 postings | 0.0% |
 
-The most notable finding is that **76.2% of postings (144 out of 189) mention none of the 16 tracked tools explicitly**.
+The most notable finding is that **76.3% of postings (145 out of 190) mention none of the 16 tracked tools explicitly**.
 
 Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (13.2%).
 
