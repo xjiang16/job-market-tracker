@@ -766,6 +766,14 @@
       "Python": 17.6,
       "Snowflake": 9.8,
       "SQL": 17.6
+    },
+    {
+      "date": "2026-12-15",
+      "Airflow": 2.0,
+      "dbt": 5.9,
+      "Python": 17.6,
+      "Snowflake": 9.8,
+      "SQL": 17.6
     }
   ]
 }
