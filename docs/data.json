@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-18",
-  "total_postings": 194,
+  "last_updated": "2026-12-19",
+  "total_postings": 195,
   "skills": [
     {
       "label": "SQL",
       "count": 25,
-      "pct": 12.9
+      "pct": 12.8
     },
     {
       "label": "Python",
       "count": 19,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "label": "AWS",
       "count": 10,
-      "pct": 5.2
+      "pct": 5.1
     },
     {
       "label": "Snowflake",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 149,
-  "none_mentioned_pct": 76.8
+  "none_mentioned": 150,
+  "none_mentioned_pct": 76.9
 }
