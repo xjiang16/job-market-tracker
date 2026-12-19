@@ -135,13 +135,13 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 18, 2026): **194 postings** after deduplication.
+Current snapshot (updated December 19, 2026): **195 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|
-| SQL | 25 postings | 12.9% |
-| Python | 19 postings | 9.8% |
-| AWS | 10 postings | 5.2% |
+| SQL | 25 postings | 12.8% |
+| Python | 19 postings | 9.7% |
+| AWS | 10 postings | 5.1% |
 | Snowflake | 9 postings | 4.6% |
 | Databricks | 7 postings | 3.6% |
 | Spark | 6 postings | 3.1% |
@@ -156,9 +156,9 @@ Current snapshot (updated December 18, 2026): **194 postings** after deduplicati
 | Docker | 0 postings | 0.0% |
 | Terraform | 0 postings | 0.0% |
 
-The most notable finding is that **76.8% of postings (149 out of 194) mention none of the 16 tracked tools explicitly**.
+The most notable finding is that **76.9% of postings (150 out of 195) mention none of the 16 tracked tools explicitly**.
 
-Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.9%).
+Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.8%).
 
 This is a growing sample, refreshed automatically once a day via [GitHub Actions](https://github.com/xjiang16/job-market-tracker/actions/workflows/refresh-results.yml). See the [live results page](https://xjiang16.github.io/job-market-tracker/) for the current interactive chart, or the roadmap below for what's next.
 <!-- AUTO-GENERATED:RESULTS:END -->
