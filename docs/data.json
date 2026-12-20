@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19",
-  "total_postings": 195,
+  "last_updated": "2026-12-20",
+  "total_postings": 196,
   "skills": [
     {
       "label": "SQL",
@@ -35,17 +35,17 @@
     {
       "label": "dbt",
       "count": 4,
-      "pct": 2.1
+      "pct": 2.0
     },
     {
       "label": "Kafka",
       "count": 4,
-      "pct": 2.1
+      "pct": 2.0
     },
     {
       "label": "Java",
       "count": 4,
-      "pct": 2.1
+      "pct": 2.0
     },
     {
       "label": "Airflow",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 150,
-  "none_mentioned_pct": 76.9
+  "none_mentioned": 151,
+  "none_mentioned_pct": 77.0
 }
