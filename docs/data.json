@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-24",
-  "total_postings": 203,
+  "last_updated": "2026-12-25",
+  "total_postings": 207,
   "skills": [
     {
       "label": "SQL",
       "count": 27,
-      "pct": 13.3
+      "pct": 13.0
     },
     {
       "label": "Python",
       "count": 20,
-      "pct": 9.9
+      "pct": 9.7
     },
     {
       "label": "AWS",
       "count": 11,
-      "pct": 5.4
+      "pct": 5.3
     },
     {
       "label": "Snowflake",
       "count": 9,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "label": "Spark",
@@ -35,22 +35,22 @@
     {
       "label": "dbt",
       "count": 4,
-      "pct": 2.0
+      "pct": 1.9
     },
     {
       "label": "Kafka",
       "count": 4,
-      "pct": 2.0
+      "pct": 1.9
     },
     {
       "label": "Java",
       "count": 4,
-      "pct": 2.0
+      "pct": 1.9
     },
     {
       "label": "Airflow",
       "count": 3,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "label": "BigQuery",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 155,
-  "none_mentioned_pct": 76.4
+  "none_mentioned": 159,
+  "none_mentioned_pct": 76.8
 }
