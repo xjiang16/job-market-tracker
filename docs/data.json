@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-26",
-  "total_postings": 207,
+  "last_updated": "2026-12-27",
+  "total_postings": 211,
   "skills": [
     {
       "label": "SQL",
       "count": 27,
-      "pct": 13.0
+      "pct": 12.8
     },
     {
       "label": "Python",
-      "count": 20,
-      "pct": 9.7
+      "count": 21,
+      "pct": 10.0
     },
     {
       "label": "AWS",
       "count": 11,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "label": "Snowflake",
@@ -25,12 +25,12 @@
     {
       "label": "Spark",
       "count": 8,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "label": "Databricks",
       "count": 7,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "label": "dbt",
@@ -55,17 +55,17 @@
     {
       "label": "BigQuery",
       "count": 2,
-      "pct": 1.0
+      "pct": 0.9
     },
     {
       "label": "GCP",
       "count": 2,
-      "pct": 1.0
+      "pct": 0.9
     },
     {
       "label": "Scala",
       "count": 2,
-      "pct": 1.0
+      "pct": 0.9
     },
     {
       "label": "Redshift",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 159,
+  "none_mentioned": 162,
   "none_mentioned_pct": 76.8
 }
