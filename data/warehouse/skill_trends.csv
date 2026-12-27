@@ -534,3 +534,8 @@ snapshot_date,skill,total_postings,mention_count,pct
 2026-12-26,python,46,7,15.2
 2026-12-26,snowflake,46,2,4.3
 2026-12-26,sql,46,7,15.2
+2026-12-27,airflow,49,0,0.0
+2026-12-27,dbt,49,1,2.0
+2026-12-27,python,49,7,14.3
+2026-12-27,snowflake,49,2,4.1
+2026-12-27,sql,49,6,12.2
