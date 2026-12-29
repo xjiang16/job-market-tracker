@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28",
-  "total_postings": 212,
+  "last_updated": "2026-12-29",
+  "total_postings": 213,
   "skills": [
     {
       "label": "SQL",
@@ -83,6 +83,6 @@
       "pct": 0.0
     }
   ],
-  "none_mentioned": 163,
-  "none_mentioned_pct": 76.9
+  "none_mentioned": 164,
+  "none_mentioned_pct": 77.0
 }

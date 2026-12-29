@@ -135,7 +135,7 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 28, 2026): **212 postings** after deduplication.
+Current snapshot (updated December 29, 2026): **213 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|
@@ -156,7 +156,7 @@ Current snapshot (updated December 28, 2026): **212 postings** after deduplicati
 | Docker | 0 postings | 0.0% |
 | Terraform | 0 postings | 0.0% |
 
-The most notable finding is that **76.9% of postings (163 out of 212) mention none of the 16 tracked tools explicitly**.
+The most notable finding is that **77.0% of postings (164 out of 213) mention none of the 16 tracked tools explicitly**.
 
 Instead, most postings describe responsibilities in general terms such as *"build data pipelines"* or *"own the data platform"* rather than naming a specific technology stack. Of the 16 tracked tools, **SQL** appears most often in this sample (12.7%).
 
