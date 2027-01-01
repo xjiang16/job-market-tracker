@@ -135,7 +135,7 @@ Apache Airflow is included as a local orchestration implementation demonstrating
 <!-- AUTO-GENERATED:RESULTS:START -->
 ## What the data shows
 
-Current snapshot (updated December 31, 2026): **226 postings** after deduplication.
+Current snapshot (updated January 01, 2027): **226 postings** after deduplication.
 
 | Tool | Mentioned in | Share |
 |------|-------------:|------:|

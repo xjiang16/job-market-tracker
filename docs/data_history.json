@@ -902,6 +902,14 @@
       "Python": 17.9,
       "Snowflake": 1.8,
       "SQL": 14.3
+    },
+    {
+      "date": "2027-01-01",
+      "Airflow": 0.0,
+      "dbt": 1.8,
+      "Python": 18.2,
+      "Snowflake": 1.8,
+      "SQL": 14.5
     }
   ]
 }
